@@ -1,3 +1,9 @@
 ### Configuration to disable unattended upgrades download and fill the disk
 - https://linuxconfig.org/disable-automatic-updates-on-ubuntu-20-04-focal-fossa-linux
 - https://wiki.debian.org/UnattendedUpgrades
+```
+cat /etc/apt/apt.conf.d/20auto-upgrades
+APT::Periodic::Update-Package-Lists "0";
+APT::Periodic::Download-Upgradeable-Packages "0";
+APT::Periodic::Unattended-Upgrade "1";
+```
