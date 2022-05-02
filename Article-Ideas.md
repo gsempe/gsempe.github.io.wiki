@@ -11,3 +11,6 @@ APT::Periodic::Unattended-Upgrade "1";
 ### rng
 - https://groups.google.com/g/sci.math/c/6BIYd0cafQo/m/Ucipn_5T_TMJ
 - https://en.wikipedia.org/wiki/George_Marsaglia
+
+### Add international display to go-money
+USD10.0 $10.0
